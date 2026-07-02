@@ -1,0 +1,7 @@
+interface:
+  display_name: "增长路径AI"
+  short_description: "将品牌与用户策略转化为增长漏斗Dashboard"
+  default_prompt: "Use $growth-funnel-skill to turn brand strategy, user insights, campaign strategy, content system, product capabilities, channel platforms, and business goals into a complete Growth Funnel AI SaaS Dashboard HTML page."
+
+policy:
+  allow_implicit_invocation: true
